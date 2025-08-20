@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1069115760081",
+    "project_id": "hotels-9db88",
+    "storage_bucket": "hotels-9db88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069115760081:android:f28de645f0ac4dfd9b14f0",
+        "android_client_info": {
+          "package_name": "com.example.bookhotels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMDoEo5yJ5J65DqjDFg2P1U5ITQcgPGk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069115760081:android:333596cbd82928889b14f0",
+        "android_client_info": {
+          "package_name": "com.example.hotels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMDoEo5yJ5J65DqjDFg2P1U5ITQcgPGk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
